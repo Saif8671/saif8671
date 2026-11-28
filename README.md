@@ -16,9 +16,9 @@
 
 <img align="right" width="220" src="https://i.pinimg.com/originals/47/f7/1d/47f71d7e352da00032e4be75df84b5c5.gif"/>
 
-I'm **Saif Ur Rahman**,a B.Tech Computer Science student specializing in **Artificial Intelligence, Machine Learning, and Cybersecurity**.
+I'm **Saif Ur Rahman**,a B.Tech Computer Science student specializing in **Artificial Intelligence, Machine Learning **.
 
-I enjoy building intelligent systems that solve real-world problems—from healthcare AI and SOC automation to full-stack SaaS products and multi-agent workflows.
+I enjoy building intelligent systems that solve real-world problems—from healthcare AI and full-stack SaaS products and multi-agent workflows.
 
 ## 🛠️ Featured Projects
 
@@ -29,8 +29,6 @@ I enjoy building intelligent systems that solve real-world problems—from healt
 | 🛡️ **Churn Shield** | Customer churn prediction and retention intelligence platform for businesses. | Python • Scikit-Learn • FastAPI • React |
 | 🤖 **JARVIS AI Assistant** | Advanced local AI assistant with voice interaction, automation, and agent capabilities. | Python • LLMs • FastAPI • Speech AI |
 | 🔍 **AI Hallucination Verifier** | Verifies AI-generated responses against trusted sources to improve reliability. | Python • RAG • LLMs • Vector DB |
-| 🛡️ **SOC Automation** | Security operations automation platform for threat detection and incident response. | Splunk • Python • Bash |
-| 🔎 **Vulnerability Scanner** | Automated vulnerability assessment and security scanning toolkit. | Python • Nmap • Security APIs |
 | 📊 **Attendance Tracker** | Smart attendance management system with analytics and reporting dashboard. | React • FastAPI • PostgreSQL |
 
 
@@ -61,8 +59,7 @@ Award Winner
 <td align="center">
 
 ### 🚀 Product Builder
-Built AI, Cybersecurity &
-SaaS Products
+Built AI & SaaS Products
 
 Used by Real Users
 
@@ -135,17 +132,6 @@ Continuous Contributor
 ![Selenium](https://img.shields.io/badge/Selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
 ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-
-### 🎨 Design & Creative
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)
-
-### 🔒 Security & Monitoring
-![Splunk](https://img.shields.io/badge/Splunk-%23000000.svg?style=for-the-badge&logo=splunk&logoColor=white)
-![TOR](https://img.shields.io/badge/TOR-%237E4798.svg?style=for-the-badge&logo=tor-project&logoColor=white)
-![WireGuard](https://img.shields.io/badge/WireGuard-%2388171A.svg?style=for-the-badge&logo=wireguard&logoColor=white)
 
 ---
 
